@@ -55,6 +55,7 @@ Work standalone with any Claude Code setup — no CAST framework required.
 | `docs` | haiku | low | Documentation, changelogs, README files |
 | `eval-writer` | sonnet | medium | Eval and benchmark fixture author for Claude API and CAST agent prompts. Generates regression fixtures that catch prompt-level behavior drift |
 | `frontend-qa` | haiku | low | UI component review and accessibility checks |
+| `merge` | haiku | low | Git merge, rebase, and conflict resolution — merges branches, resolves conflicts, prunes dead worktrees |
 | `migration-reviewer` | opus | high | Database schema change reviewer. Analyzes migration files for safety, generates rollback plans, validates ordering, and checks for data-loss risks |
 | `perf-sentinel` | sonnet | medium | Performance regression detector. Runs benchmarks, interprets results in context of recent changes, and suggests git bisect targets |
 | `planner` | sonnet | high | Write structured plans with Agent Dispatch Manifests |
