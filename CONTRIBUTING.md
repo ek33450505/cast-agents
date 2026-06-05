@@ -30,7 +30,7 @@ Required frontmatter fields:
 |---|---|---|
 | `name` | string | Agent identifier (must match filename without `.md`) |
 | `description` | string | One-line description shown in `cast-agents list` |
-| `model` | `haiku` or `sonnet` | Claude model to use |
+| `model` | `haiku`, `sonnet`, or `opus` | Claude model to use |
 | `effort` | `low`, `medium`, `high` | Expected task complexity |
 | `tools` | list | Tools the agent is allowed to use |
 
