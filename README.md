@@ -1,7 +1,7 @@
 # cast-agents
 
 [![CI](https://github.com/ek33450505/cast-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/ek33450505/cast-agents/actions/workflows/ci.yml)
-![version](https://img.shields.io/badge/version-0.5.0-blue)
+![version](https://img.shields.io/badge/version-0.5.1-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey)
 ![agents](https://img.shields.io/badge/agents-23-purple)
@@ -104,7 +104,7 @@ Concerns: coverage/auth.ts is at 61% — below the 80% threshold. Consider addin
 
 ## Model selection rationale
 
-Haiku agents handle high-frequency, low-complexity tasks — commit messages, code review, push validation, running tests, doc writing, shell scripting, devops, morning briefings, dep auditing, release notes, and test writing. Sonnet agents handle reasoning-heavy work — writing code, debugging, planning, research, security review, API contracts, eval writing, PR review, and performance analysis. Opus is reserved for migration-reviewer, where the cost of a missed data-loss risk outweighs the model price difference. The 12 haiku / 9 sonnet / 1 opus split and the cost differences between models makes this worth understanding before you dispatch everything to sonnet.
+Haiku agents handle high-frequency, low-complexity tasks — commit messages, code review, push validation, running tests, doc writing, shell scripting, devops, morning briefings, dep auditing, release notes, and test writing. Sonnet agents handle reasoning-heavy work — writing code, debugging, planning, research, security review, API contracts, eval writing, PR review, and performance analysis. Opus is reserved for migration-reviewer, where the cost of a missed data-loss risk outweighs the model price difference. The 13 haiku / 9 sonnet / 1 opus split and the cost differences between models makes this worth understanding before you dispatch everything to sonnet.
 
 Rule of thumb: if the task requires reading and deciding (not reading and writing), start with haiku.
 
@@ -152,7 +152,7 @@ cast-agents is for teams and individuals who want the specialized agents without
 | [cast-dash](https://github.com/ek33450505/cast-dash) | Terminal UI dashboard for live swarm monitoring. 4-panel real-time display (Textual framework). | ![](https://img.shields.io/github/v/release/ek33450505/cast-dash?style=flat-square) | `brew tap ek33450505/cast-dash && brew install cast-dash` |
 | [cast-claudes_journal](https://github.com/ek33450505/cast-claudes_journal) | Session continuity — Claude's Journal auto-injects prior-day context via SessionStart hook. Obsidian vault sync. | ![](https://img.shields.io/github/v/release/ek33450505/cast-claudes_journal?style=flat-square) | `brew tap ek33450505/homebrew-claudes-journal && brew install claudes-journal` |
 | [cast-website](https://github.com/ek33450505/cast-website) | castframework.dev — marketing site and docs portal for the CAST ecosystem. | ![](https://img.shields.io/github/v/release/ek33450505/cast-website?style=flat-square) | — |
-| [cast-desktop](https://github.com/ek33450505/cast-desktop) | Tauri 2 native app — embedded PTY terminal, command palette, 11 dashboard views, Constellation 3D graph. NEW. | ![](https://img.shields.io/github/v/release/ek33450505/cast-desktop?style=flat-square) | `brew tap ek33450505/homebrew-cast-desktop && brew install cast-desktop` |
+| [cast-desktop](https://github.com/ek33450505/cast-desktop) | Tauri 2 native app — embedded PTY terminal, command palette, 11 dashboard views. | ![](https://img.shields.io/github/v/release/ek33450505/cast-desktop?style=flat-square) | `brew tap ek33450505/homebrew-cast-desktop && brew install cast-desktop` |
 <!-- ECOSYSTEM_END -->
 
 ## License

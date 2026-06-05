@@ -2,6 +2,20 @@
 
 All notable changes to cast-agents are documented here.
 
+## [0.5.1] — 2026-06-05 — Ecosystem Audit Fixes
+
+Surfaced by the 2026-06-05 CAST ecosystem audit. Closes stat drift, false feature claim, settings hygiene, and logic drift findings.
+
+### Changed
+- `agents/commit.md`: added flagship's "Verify-before-claim (Anti-hallucination guard)" section — agents must run actual git commands before claiming `Status: DONE`; zero-tool-calls rule prevents hallucinated commit success
+- `agents/push.md`: removed stale pre-push BATS test gate (flagship removed it in §3.8.G — test policy 2026-06-02); removed hardcoded `edkubiak`/`~/Projects/personal/` personal-repo heuristics; added `cast.json`/`CAST_REPO_CLASS` portable detection; added Verify-before-claim section and mandatory `ls-remote` post-push SHA check
+- `agents/planner.md`: genericized Stack Context — removed leaked personal project names (TARUS, TARS-Lite, ses-viewer, erate-frontend) and aligned to flagship's generic description
+- `bin/cast-agents`: updated agent count description `17` → `23` in banner and usage text
+- `Formula/cast-agents.rb`: updated `desc` count `17` → `23`, `version` `0.1.0` → `0.5.1`, `url` to point at tag `v0.5.1` (sha256 is a placeholder — update after tag is cut)
+- `README.md`: updated haiku tier count `12` → `13` in model rationale; removed "Constellation 3D graph" false feature claim from cast-desktop ecosystem entry
+- `CLAUDE.md`: corrected install paths `agents/core/` → `agents/` (×2)
+- `CONTRIBUTING.md`: added `opus` to the `model` field valid values table
+
 ## [0.5.0] — 2026-05-25 — Canonical Sync
 
 Surfaced by the 2026-05-25 CAST ecosystem audit. Brings cast-agents back in line with `claude-agent-team` after several months of one-way drift.

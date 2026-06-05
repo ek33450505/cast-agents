@@ -8,7 +8,7 @@ Agent registry for CAST (Claude Agent Specialist Team).
 bash install.sh
 ```
 
-Installs the `cast-agents` CLI to PATH and creates `~/.claude/agents/core/` with 23 agent definitions.
+Installs the `cast-agents` CLI to PATH and creates `~/.claude/agents/` with 23 agent definitions.
 
 ## Test
 
@@ -30,6 +30,6 @@ cast-agents <agent-name> [--list|--validate]
 
 - **agents/** — 23 markdown files, each a YAML frontmatter + prompt body. No compilation; consumed directly by Claude Code.
 - **bin/cast-agents** — CLI tool to list, validate, or dispatch agent definitions.
-- **install.sh** — Copies agents to `~/.claude/agents/core/` and registers CLI.
+- **install.sh** — Copies agents to `~/.claude/agents/` and registers CLI.
 
 See README.md for architecture and agent list.

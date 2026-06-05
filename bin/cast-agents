@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# cast-agents — 17 specialist Claude Code agent definitions
+# cast-agents — 23 specialist Claude Code agent definitions
 #
 # Usage: cast-agents <subcommand> [args]
 #
@@ -184,7 +184,7 @@ _cmd_info() {
 # ── Usage ─────────────────────────────────────────────────────────────────────
 _usage() {
   cat <<USAGE
-${C_BOLD}cast-agents v${CA_VERSION}${C_RESET} — 17 specialist Claude Code agent definitions
+${C_BOLD}cast-agents v${CA_VERSION}${C_RESET} — 23 specialist Claude Code agent definitions
 
 Usage: cast-agents <subcommand> [args]
 
