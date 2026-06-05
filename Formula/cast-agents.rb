@@ -3,7 +3,7 @@ class CastAgents < Formula
   homepage "https://github.com/ek33450505/cast-agents"
   url "https://github.com/ek33450505/cast-agents/archive/refs/tags/v0.5.1.tar.gz"
   version "0.5.1"
-  sha256 "PLACEHOLDER_SHA256_UPDATE_AFTER_TAG"
+  sha256 "1fa12eb106447d6bd5fd58065839ab0624919214a27653602836a0327c64c762"
   license "MIT"
 
   def install
