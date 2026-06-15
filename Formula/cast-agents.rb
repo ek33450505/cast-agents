@@ -1,9 +1,9 @@
 class CastAgents < Formula
   desc "23 specialist Claude Code agents — commit, debug, review, plan, and more"
   homepage "https://github.com/ek33450505/cast-agents"
-  url "https://github.com/ek33450505/cast-agents/archive/refs/tags/v0.5.1.tar.gz"
-  version "0.5.1"
-  sha256 "1fa12eb106447d6bd5fd58065839ab0624919214a27653602836a0327c64c762"
+  url "https://github.com/ek33450505/cast-agents/archive/refs/tags/v0.6.0.tar.gz"
+  version "0.6.0"
+  sha256 "c7f5969c1d612fc271a87f76332ce407ee9a9d75f888b3ddfebf2478178098e2"
   license "MIT"
 
   def install
