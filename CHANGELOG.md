@@ -2,6 +2,25 @@
 
 All notable changes to cast-agents are documented here.
 
+## [0.6.0] — 2026-06-15 — v8 "Native CAST" Parity
+
+Faithful backport of the flagship claude-agent-team v8.0.0 release to the satellite's flat layout.
+
+### Changed
+- All 23 agent definitions synced from flagship `agents/core/` to `agents/` (planner Batch-3 split, test-writer/perf-sentinel BATS-isolation rule, commit pre-commit HARD RULE, code-writer skill wiring, eval-writer YAML rewrite, push→cast-push.sh delegation, and all other v8 agent updates)
+
+### Added
+- `skills/typescript-conventions/` — TypeScript coding conventions skill
+- `skills/python-conventions/` — Python coding conventions skill
+- `skills/stack-reference/` — Tech stack reference skill
+- `skills/agent-registry/` — Agent registry skill
+- `skills/git-activity/` — Git activity skill used by morning-briefing
+- `skills/briefing-writer/` — Briefing writer skill used by morning-briefing
+- `schemas/agent-handoff.json` — Agent handoff schema
+- `scripts/cast-push.sh` — Safe push delegation script (required by push agent)
+- `scripts/cast-stack-inject.sh` — Stack profile injection script (required by planner)
+- `scripts/cast_handoff_parser.py` — Handoff parser utility
+
 ## [0.5.1] — 2026-06-05 — Ecosystem Audit Fixes
 
 Surfaced by the 2026-06-05 CAST ecosystem audit. Closes stat drift, false feature claim, settings hygiene, and logic drift findings.
